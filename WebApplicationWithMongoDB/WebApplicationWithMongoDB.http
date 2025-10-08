@@ -1,0 +1,6 @@
+@WebApplicationWithMongoDB_HostAddress = http://localhost:5010
+
+GET {{WebApplicationWithMongoDB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
